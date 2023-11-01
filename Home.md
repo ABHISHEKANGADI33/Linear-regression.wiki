@@ -27,12 +27,6 @@ mtp.scatter(x_train,y_train,color="green")\
 mtp.plot(x_train,x_pred,color="red")\
 mtp.title("LINEAR REGRESSION")
 mtp.show()
-![download](https://github.com/ABHISHEKANGADI33/Linear-regression/assets/105427401/a7465cd1-919e-4836-becb-a7af4ff9e203)
-
-
-
-Lasso Model Coefficients: [0.]\
-Lasso Model Intercept: [7.02909738]\
-Ridge Model Coefficients: [2.88178965]\
-Ridge Model Intercept: [4.30411259]
-``````
+![download](https://github.com/ABHISHEKANGADI33/Linear-regression/assets/105427401/a461f8b3-69ee-4433-b157-1977dc4edb94)\
+Slope (Coefficient): 0.9320493381961231\
+Intercept: 66996.04685899275
